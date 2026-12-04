@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:14304F,100:00F7FF&height=200&section=header&text=Ahmad%20Sattar&fontSize=54&fontColor=FFFFFF&fontAlignY=34&desc=Full-Stack%20Engineer%20%C2%B7%20Building%20scalable%20web%20applications&descSize=17&descAlignY=54" width="100%" alt="Ahmad Sattar" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=640&height=45&lines=React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+Ruby+on+Rails+%7C+GraphQL;AWS+%7C+DynamoDB+%7C+PostgreSQL;5%2B+years+shipping+production+software" alt="What I do" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=640&height=45&lines=React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+Ruby+on+Rails+%7C+GraphQL;AWS+%7C+DynamoDB+%7C+PostgreSQL;6%2B+years+shipping+production+software" alt="What I do" />
 
 <br />
 
